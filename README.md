@@ -1,16 +1,13 @@
-## Hi there 👋
+### Привет! Я rpo6oBLLjuk
 
-<!--
-**rpo6oBLLjuk/rpo6oBLLjuk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Разработчик на **C#** с основным фокусом на **Unity** и интерактивные 2D/3D-приложения. Помимо геймдева и 3D-инструментов, разрабатываю десктопные утилиты, веб-сервисы и скрипты автоматизации на экосистеме **.NET** и **Python**.
 
-Here are some ideas to get you started:
+#### 🛠 Технологический стек
+* **Основной стек (GameDev / 3D):** C#, Unity (2D/3D-геометрия, кастомные контроллеры, UI (uGUI), desktop/mobile сборки)
+* **Desktop-разработка:** WPF, WinForms
+* **Backend и скрипты:** ASP.NET Core Web API, Python, REST API, Swagger
+* **Базы данных и ORM:** PostgreSQL, SQLite, MS SQL Server, Entity Framework Core, ADOnet
+* **Frontend и инфраструктура:** React, JavaScript (ES6+), Docker (+Compose), Git
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 📫 Контакты
+* Telegram: [@Musatov_Daniil](https://t.me/Musatov_Daniil)
