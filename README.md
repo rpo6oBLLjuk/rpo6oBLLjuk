@@ -3,7 +3,7 @@
 Разработчик программного обеспечения (C#) с ключевой специализацией на движке Unity и интерактивных 2D/3D-решениях. Имею опыт разработки кроссплатформенных клиентских приложений, серверных веб-сервисов (REST API) и инструментов автоматизации с использованием технологий .NET и Python
 
 
-#### 🛠 Технологический стек
+####  ▸  Технологический стек
 | Направление | Инструменты и технологии |
 | :--- | :--- |
 | **GameDev** | **C#**, **Unity** (2D/3D-геометрия, кастомные контроллеры, UI / uGUI, desktop/mobile сборки) |
@@ -12,7 +12,9 @@
 | **Базы данных и ORM** | **PostgreSQL**, **SQLite**, **MS SQL Server**, Entity Framework Core, ADO.NET |
 | **Frontend и DevOps** | **React**, **JavaScript (ES6+)**, **Docker** (+Compose), Git |
 
-#### 📫 Связаться со мной
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=rpo6oBLLjuk&hide_progress=true&custom_title=Популярные%20языки&langs_count=3&hide=css,html,hlsl,dockerfile,shaderlab&theme=holi)
+
+####  ▸  Связаться со мной
 [![Telegram](https://custom-icon-badges.demolab.com/badge/Musatov_Daniil-blue.svg?logo=telegram&logoColor=white&style=for-the-badge)](https://t.me/Musatov_Daniil)
 [![Discord](https://custom-icon-badges.demolab.com/badge/Гробовщик-purple.svg?logo=discord&logoColor=white&style=for-the-badge)](https://discord.com/users/698198526085169252)
 
